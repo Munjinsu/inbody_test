@@ -22,7 +22,7 @@ const InBodyMain = () => {
 
     const [step, setStep]         = useState(STEP.LIST);
     const [bodyParts, setBodyParts]    = useState([]);     // 설정된 관리 부위 코드
-    const [hasBwaResult, setHasBwaResult] = useState(false);  // BWA 검사 결과 존재 여부
+    // const [hasBwaResult, setHasBwaResult] = useState(false);  // BWA 검사 결과 존재 여부
 
     const goToSelect = useCallback(() => setStep(STEP.SELECT), []);
     const goToList   = useCallback(() => setStep(STEP.LIST),   []);
