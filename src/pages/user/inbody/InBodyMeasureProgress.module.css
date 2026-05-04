@@ -1,0 +1,174 @@
+.tapArea {
+    width: 100%;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+.tapArea:focus-visible {
+    outline: 2px solid var(--color-main-5);
+    outline-offset: -4px;
+    border-radius: 1.2rem;
+}
+
+.wrap {
+    width: 100%;
+    min-height: calc(100vh  - 22rem);
+    min-height: calc(100dvh - 22rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: var(--sp-30) 0;
+}
+
+/* ---------- slide ---------- */
+.slide {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.8rem;
+    width: 100%;
+    animation: slideFade 0.32s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@keyframes slideFade {
+    from { transform: translateY(8px); opacity: 0; }
+    to   { transform: translateY(0);   opacity: 1; }
+}
+
+.title {
+    font-size: var(--mo-fz-xmlg);
+    font-weight: 700;
+    color: var(--color-main-black);
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+    white-space: pre-line;
+}
+
+/* "BWA 연결중..." */
+.connecting {
+    font-size: var(--mo-fz-md);
+    color: var(--color-main-gray);
+}
+
+/* ---------- 일러스트 placeholder ---------- */
+.illust {
+    width: 70%;
+    max-width: 22rem;
+    aspect-ratio: 1 / 1;
+    border-radius: 1.6rem;
+    object-fit: cover;
+    background-color: var(--color-main-bg-gray-45);
+}
+
+/* ---------- 체중 박스 (스텝 2) ---------- */
+.weightBox {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--sp-10);
+    padding: var(--sp-12) var(--sp-20);
+}
+.weightValue {
+    display: inline-flex;
+    align-items: center;
+    height: 5.8rem;
+    padding: 0 var(--sp-16);
+    background-color: var(--color-main-gray-45);
+    border: 1px solid var(--color-main-bg-gray-50);
+    border-radius: var(--radius-16);
+    font-size: 3.6rem;
+    font-weight: 800;
+    color: var(--color-main-black);
+    letter-spacing: -0.02em;
+    line-height: 1;
+}
+.weightUnit {
+    font-size: var(--mo-fz-xlg);
+    font-weight: 400;
+    color: var(--color-main-gray);
+}
+
+/* ---------- 경고 박스 (스텝 5) ---------- */
+.warning {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: var(--sp-08);
+    padding: var(--sp-12) var(--sp-20);
+    margin-top: var(--sp-20);
+    background-color: var(--color-important-5);
+    border-radius: var(--radius-16);
+    text-align: left;
+}
+.warningIcon {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.6rem;
+    height: 1.6rem;
+    margin-top: 0.2rem;
+    background-color: var(--color-point);
+    color: var(--color-white);
+    border-radius: 50%;
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1;
+}
+.warningText {
+    font-size: var(--mo-fz-smd);
+    font-weight: 700;
+    color: var(--color-important);
+    line-height: 1.4;
+    white-space: pre-line;
+}
+
+/* ---------- 퍼센트 (스텝 6) ---------- */
+.percent {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: var(--sp-20);
+    color: var(--color-main-5);
+}
+.percentNum {
+    font-size: 3.6rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1;
+}
+.percentSign {
+    font-size: 2.4rem;
+    font-weight: 400;
+}
+
+/* ---------- footer ---------- */
+.fixedFooter {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 10;
+    padding: var(--sp-12) var(--sp-16) calc(var(--sp-12) + env(safe-area-inset-bottom));
+    background-color: var(--color-white);
+}
+.confirmBtn {
+    width: 100%;
+    height: 5rem;
+    border-radius: 1.6rem;
+    font-size: var(--mo-fz-md);
+    font-weight: 700;
+    transition: transform .15s ease, opacity .2s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+.confirmBtnActive {
+    background-color: var(--color-main-5);
+    color: var(--color-white);
+    cursor: pointer;
+}
+.confirmBtnActive:active {
+    transform: scale(0.98);
+}
+.confirmBtnDisabled {
+    background-color: var(--color-main-bg-gray-45);
+    color: var(--color-main-gray);
+    cursor: not-allowed;
+}

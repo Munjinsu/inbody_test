@@ -1,0 +1,77 @@
+.dim {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--sp-20);
+    background-color: rgba(0, 0, 0, 0.5);
+    animation: dimIn .18s ease-out;
+}
+
+.modal {
+    width: 100%;
+    max-width: 32rem;
+    padding: var(--sp-32) var(--sp-16) var(--sp-16);
+    border-radius: var(--radius-20);
+    background-color: var(--color-white);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+    animation: modalIn .22s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+}
+
+.title {
+    margin-bottom: var(--sp-10);
+    font-size: var(--mo-fz-md);
+    font-weight: 700;
+    color: var(--color-main-black);
+    text-align: center;
+}
+
+.message {
+    margin-bottom: var(--sp-32);
+    font-size: var(--mo-fz-smd);
+    line-height: 1.5;
+    color: var(--color-main-gray);
+    text-align: center;
+    white-space: pre-line;
+}
+
+.btnGroup {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-08);
+}
+
+.btn {
+    height: 4rem;
+    border-radius: 1rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    transition: transform .15s ease, opacity .2s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+.btn:active {
+    transform: scale(0.97);
+}
+.btnCancel {
+    background-color: var(--color-main-gray-45);
+    color: var(--color-main-gray);
+}
+.btnPrimary {
+    background-color: var(--color-main-5);
+    color: var(--color-white);
+}
+.btnDanger {
+    background-color: var(--color-point);
+    color: var(--color-white);
+}
+
+@keyframes dimIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+@keyframes modalIn {
+    from { opacity: 0; transform: translateY(8px) scale(0.96); }
+    to   { opacity: 1; transform: translateY(0) scale(1); }
+}

@@ -1,0 +1,48 @@
+.section {
+    margin-top: var(--sp-12);
+}
+.sectionTitle {
+    margin-bottom: var(--sp-12);
+    padding: 0 var(--sp-04);
+    font-size: var(--mo-fz-lg);
+    font-weight: 700;
+    color: var(--color-main-gray);
+}
+.sectionHead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--sp-12);
+    padding: 0 var(--sp-04);
+}
+.sectionHead .sectionTitle {
+    margin-bottom: 0;
+    padding: 0;
+}
+
+.legend {
+    display: flex;
+    align-items: center;
+    font-size: var(--mo-fz-xsm);
+    font-weight: 700;
+    color: var(--color-gray-60);
+}
+.legendDot {
+    display: inline-block;
+    width: 0.6rem;
+    height: 0.6rem;
+    margin-right: var(--sp-04);
+    border-radius: 50%;
+    vertical-align: middle;
+}
+
+.legendDot:last-child {margin-left: var(--sp-12);}
+
+.legendGood { background-color: var(--color-main-5); }
+.legendWarn { background-color: var(--color-point); }
+
+.mealList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-12);
+}

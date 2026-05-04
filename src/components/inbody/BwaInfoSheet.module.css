@@ -1,0 +1,88 @@
+/* src/components/inbody/BwaInfoSheet.module.css */
+
+.swiper {
+    width: 100%;
+    padding: var(--sp-08) 0 0;
+}
+
+.slide {
+    display: flex !important;          /* swiper 기본 inline-flex 덮어쓰기 */
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 var(--sp-04) var(--sp-16);
+    box-sizing: border-box;
+    height: auto;
+}
+
+.text {
+    margin-bottom: var(--sp-20);
+    font-size: var(--mo-fz-md);
+    color: var(--color-main-gray);
+    line-height: 1.55;
+    white-space: pre-line;
+    min-height: 4.4rem;                /* 슬라이드 간 줄 수 차이로 높이 점프 방지 */
+}
+
+.illust {
+    width: 60%;
+    max-width: 18rem;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    border-radius: 1.6rem;
+    background-color: var(--color-main-bg-gray-45);
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+/* ---------- pagination dots ---------- */
+.pagination {
+    display: flex !important;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: var(--sp-04) 0 var(--sp-04);
+}
+.dot {
+    display: inline-block;
+    width: 0.8rem;
+    height: 0.8rem;
+    border-radius: 50%;
+    background-color: var(--color-main-gray-20);
+    cursor: pointer;
+    transition: background-color .25s ease;
+}
+.dotActive {
+    background-color: var(--color-main-5);
+}
+
+/* ---------- footer ---------- */
+.footerInner {
+    padding: 0 var(--sp-16);
+}
+.confirmBtn {
+    width: 100%;
+    height: 5rem;
+    border-radius: 1.6rem;
+    background-color: var(--color-main-5);
+    color: var(--color-white);
+    font-size: var(--mo-fz-md);
+    font-weight: 700;
+    transition: transform .15s ease, opacity .2s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+.confirmBtn:active {
+    transform: scale(0.98);
+}
+
+/* ---------- a11y ---------- */
+.srOnly {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}

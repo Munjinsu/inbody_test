@@ -1,0 +1,105 @@
+.head {
+    padding: var(--sp-20) 0 var(--sp-20);
+    text-align: center;
+}
+.title {
+    margin-bottom: var(--sp-08);
+    font-size: var(--mo-fz-lg);
+    font-weight: 700;
+    color: var(--color-main-black);
+    letter-spacing: -0.02em;
+}
+.desc {
+    font-size: var(--mo-fz-md);
+    color: var(--color-main-gray);
+    line-height: 1.5;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-12);
+    padding: 0 1.4rem;
+    margin: 0;
+    list-style: none;
+}
+
+.item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: var(--sp-12);
+    padding: var(--sp-16);
+    border-radius: var(--radius-20);
+    background-color: var(--color-main-gray-45);
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: background-color .15s ease;
+}
+.itemChecked {
+    background-color: rgba(73, 130, 255, 0.10);
+}
+
+/* native input 은 시각적으로 숨기되 접근성용으로 DOM 에 유지 */
+.checkInput {
+    position: absolute;
+    width: 0;
+    height: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+.checkBox {
+    flex-shrink: 0;
+    width: 2rem;
+    height: 2rem;
+    border: 1.5px solid var(--color-main-gray-50, #d9d9d9);
+    border-radius: 0.5rem;
+    background-color: var(--color-white);
+    transition: background-color .15s ease, border-color .15s ease;
+}
+.checkInput:checked + .checkBox {
+    border-color: var(--color-main-5);
+    background-color: var(--color-main-5);
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><polyline points='20 6 9 17 4 12'/></svg>");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 65%;
+}
+.checkInput:focus-visible + .checkBox {
+    outline: 2px solid var(--color-main-5);
+    outline-offset: 2px;
+}
+.label {
+    font-size: var(--mo-fz-md);
+    font-weight: 700;
+    color: var(--color-main-black);
+}
+
+/* viewport 하단 고정 footer */
+.fixedFooter {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 10;
+    padding: var(--sp-12) var(--sp-16) calc(var(--sp-12) + env(safe-area-inset-bottom));
+    background-color: var(--color-white);
+}
+.confirmBtn {
+    width: 100%;
+    height: 5rem;
+    border-radius: 1.6rem;
+    background-color: var(--color-main-5);
+    color: var(--color-white);
+    font-size: var(--mo-fz-md);
+    font-weight: 700;
+    transition: transform .15s ease, opacity .2s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+.confirmBtn:active:not(:disabled) {
+    transform: scale(0.98);
+}
+.confirmBtn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}

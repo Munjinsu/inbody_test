@@ -1,0 +1,113 @@
+.wrap {
+    width: 100%;
+    min-height: calc(100vh  - 15rem);
+    min-height: calc(100dvh - 15rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: var(--sp-20) 0;
+}
+
+.measuredAt {
+    margin-bottom: var(--sp-12);
+    font-size: var(--mo-fz-sm);
+    color: var(--color-main-gray);
+    text-align: center;
+}
+
+/* ---------- 요약 카드 ---------- */
+.summary {
+    padding: var(--sp-20) var(--sp-16);
+    margin-bottom: var(--sp-16);
+    background: linear-gradient(135deg, rgba(73, 130, 255, 0.10), rgba(73, 130, 255, 0.02));
+    border-radius: 1.6rem;
+}
+.label {
+    margin-bottom: var(--sp-08);
+    font-size: var(--mo-fz-smd);
+    font-weight: 700;
+    color: var(--color-main-gray);
+}
+.totalRow {
+    display: flex;
+    align-items: baseline;
+    gap: var(--sp-04);
+    margin-bottom: var(--sp-04);
+}
+.totalValue {
+    font-size: 3.6rem;
+    font-weight: 800;
+    color: var(--color-main-black);
+    letter-spacing: -0.03em;
+    line-height: 1;
+}
+.unit {
+    font-size: var(--mo-fz-md);
+    font-weight: 700;
+    color: var(--color-main-black);
+}
+.delta {
+    margin-left: var(--sp-08);
+    font-size: var(--mo-fz-smd);
+    font-weight: 700;
+}
+.deltaUp   { color: var(--color-main-5); }
+.deltaDown { color: var(--color-point); }
+.subtext {
+    font-size: var(--mo-fz-sm);
+    color: var(--color-main-gray);
+}
+
+/* ---------- 부위별 카드 ---------- */
+.partsSection {
+    padding: var(--sp-20) var(--sp-16);
+    background-color: var(--color-white);
+    border: 1px solid var(--color-main-bg-gray-45);
+    border-radius: 1.6rem;
+}
+.partsList {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+.partItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--sp-12) 0;
+    border-bottom: 1px solid var(--color-main-bg-gray-45);
+}
+.partItem:last-child  { border-bottom: none; padding-bottom: 0; }
+.partItem:first-child { padding-top: 0; }
+
+.partLabel {
+    font-size: var(--mo-fz-md);
+    font-weight: 600;
+    color: var(--color-main-black);
+}
+.partRight {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-12);
+}
+.partValue {
+    font-size: var(--mo-fz-md);
+    font-weight: 700;
+    color: var(--color-main-black);
+}
+.partStatus {
+    padding: 0.4rem var(--sp-08);
+    border-radius: 0.8rem;
+    font-size: var(--mo-fz-xsm);
+    font-weight: 700;
+}
+.statusNormal {
+    background-color: rgba(73, 130, 255, 0.12);
+    color: var(--color-main-5);
+}
+.statusWarn {
+    background-color: rgba(255, 107, 107, 0.12);
+    color: var(--color-point);
+}

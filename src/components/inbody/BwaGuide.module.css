@@ -1,0 +1,201 @@
+.wrap {
+    position: relative;
+    overflow-x: hidden;
+}
+
+
+/* ---------- slide animation (스텝 전환) ---------- */
+.slide {
+    padding: var(--sp-30) 0 calc(7rem + env(safe-area-inset-bottom));
+    will-change: transform, opacity;
+    animation: slideFwd 0.32s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@keyframes slideFwd {
+    from { transform: translateX(8%);  opacity: 0; }
+    to   { transform: translateX(0);   opacity: 1; }
+}
+
+/* ============================================================
+   intro layout (스텝 1-4)
+   ============================================================ */
+.intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.introTitle {
+    margin-bottom: var(--sp-08);
+    font-size: var(--mo-fz-xmlg);
+    font-weight: 700;
+    color: var(--color-main-black);
+    letter-spacing: -0.02em;
+}
+.introDesc {
+    margin-bottom: var(--sp-30);
+    font-size: var(--mo-fz-lg);
+    color: var(--color-main-gray);
+}
+
+.guideList {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-12);
+    padding: 0 1.5rem;
+    margin: 0;
+    list-style: none;
+}
+
+ .guideItemEnter {
+     animation: itemFadeUp 2s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+     animation-delay: 0.15s;       /* 슬라이드 전환 후 살짝 텀 */
+ }
+ @keyframes itemFadeUp {
+     from {
+         transform: translateY(16px);
+         opacity: 0;
+     }
+     to {
+         transform: translateY(0);
+         opacity: 1;
+     }
+ }
+
+
+.guideItem {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: var(--sp-12);
+    padding: var(--sp-16);
+    background-color: var(--color-white);
+    border: 2px solid var(--color-main-bg-gray-45);
+    border-radius: var(--radius-20);
+    text-align: left;
+    transition: border-color .2s ease;
+}
+
+/* 그라데이션 보더 애니메이션 (강조 박스) */
+.guideItemActive {
+    border-color: transparent;
+}
+.guideItemActive::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    padding: 4.5px;                       /* 보더 두께 */
+    border-radius: inherit;
+    background: linear-gradient(
+        90deg,
+        #ff6b9d, #ffb454, #66d28e, #4d9aff, #b87cf0, #ff6b9d
+    );
+    background-size: 300% 100%;
+    /* 안쪽 영역을 마스크로 잘라내 보더만 표시 */
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+            mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+            mask-composite: exclude;
+    animation: shimmer 3s linear infinite;
+    pointer-events: none;
+}
+@keyframes shimmer {
+    0%   { background-position:   0% 0; }
+    100% { background-position: 300% 0; }
+}
+
+.guideIcon {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 4rem;
+    height: 4rem;
+}
+.guideText {
+    flex: 1;
+    min-width: 0;
+}
+.guideIdx {
+    display: block;
+    margin-bottom: var(--sp-04);
+    font-size: var(--mo-fz-md);
+    font-weight: 700;
+    color: var(--color-main-5);
+}
+.guideMsg {
+    font-size: var(--mo-fz-smd);
+    color: var(--color-main-gray);
+    line-height: 1.4;
+}
+
+/* ============================================================
+   instruct layout (스텝 5-9)
+   ============================================================ */
+.instruct {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.instructTitle {
+    margin-bottom: var(--sp-12);
+    font-size: var(--mo-fz-xmlg);
+    font-weight: 700;
+    color: var(--color-main-black);
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+    white-space: pre-line;
+}
+.instructDesc {
+    margin-bottom: var(--sp-30);
+    font-size: var(--mo-fz-lg);
+    color: var(--color-main-gray);
+    line-height: 1.55;
+    white-space: pre-line;
+}
+.instructIllust { 
+    width: 70%;
+    max-width: 24rem;
+    aspect-ratio: 1 / 1;
+    border-radius: 1.6rem;
+    object-fit: contain;
+    
+}
+
+/* ============================================================
+   footer
+   ============================================================ */
+.fixedFooter {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 10;
+    padding: var(--sp-12) var(--sp-16) calc(var(--sp-12) + env(safe-area-inset-bottom));
+    background-color: var(--color-white);
+}
+.cta {
+    width: 100%;
+    height: 5rem;
+    border-radius: 1.6rem;
+    font-size: var(--mo-fz-md);
+    font-weight: 700;
+    transition: transform .15s ease, opacity .2s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+.cta:active {
+    transform: scale(0.98);
+}
+.ctaPrimary {
+    background-color: var(--color-main-5);
+    color: var(--color-white);
+}
+.ctaOutline {
+    background-color: rgba(73, 130, 255, 0.12);
+    color: var(--color-main-5);
+}

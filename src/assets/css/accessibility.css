@@ -1,0 +1,120 @@
+/* ==========================
+   고대비 모드
+   ========================== */
+:root.high-contrast {
+  /* 기본 글자색/배경색 반전 */
+  --color-main-10 : #fff;
+  --color-main-15 : #fff;
+  --color-main-20 : #fff;
+  /* --color-main-25 : #fff; */
+  --color-main-30 : #fff;
+  --color-main-35 : #fff;
+  --color-main-40 : #fff;
+  --color-main-55 : #3284FF;
+
+  --color-main-gray    : #000;
+  --color-main-gray-5  : #000;
+  --color-main-gray-10 : #000;
+  --color-main-gray-15 : #000;
+  --color-main-gray-20 : #000;
+  --color-main-gray-30 : #000;
+  --color-main-gray-40 : #000;
+  --color-main-gray-50 : #000;
+  --color-main-gray-60 : #000;
+
+  
+  /* 중요 표시 색상: 빨강 */
+  --color-important: #FF0000;
+  --color-important-5: #FFDCDC;
+
+  /* 본문 텍스트 → 흰색 배경에 검정 글자 */
+  --color-main-black: #000000;
+
+}
+
+/* ==========================
+   큰 글씨 모드
+   font-basic", "font-medium", "font-large"
+   ========================== */
+:root.font-basic {  
+  --mo-fz-xxxsm: 0.8rem; 
+  --mo-fz-xxssm: 0.9rem;
+  --mo-fz-xxsm: 1.1rem;
+  --mo-fz-xsm: 1.2rem;
+  --mo-fz-sm: 1.3rem;
+  --mo-fz-smd: 1.4rem;
+  --mo-fz-md: 1.6rem;
+  --mo-fz-lg: 1.8rem;
+  --mo-fz-xlg: 2rem;
+  --mo-fz-xxlg: 3rem;
+
+  --sp-nav-58 : 5.8rem;
+  
+  --sp-cir-16 : 1.6rem;
+  --sp-cir-40 : 4rem;
+  --sp-cir-52 : 5.2rem;
+
+  --sp-56 : 5.6rem;
+  --sp-105 : 12.5rem;
+  --sp-122 : 14.2rem;
+
+  --sp-wid-86 : 8.6rem;
+
+  --sp-acc-0 : 0;
+}
+
+:root.font-medium {
+  --mo-fz-xxxsm: 1.1rem; 
+  --mo-fz-xxssm: 1.1rem;
+  --mo-fz-xxsm: 1.3rem;
+  --mo-fz-xsm: 1.4rem;
+  --mo-fz-sm: 1.5rem;
+  --mo-fz-smd: 1.6rem;
+  --mo-fz-md: 1.8rem;
+  --mo-fz-lg: 2rem;
+  --mo-fz-xlg: 2.2rem;
+  --mo-fz-xxlg: 3.2rem;
+
+  --sp-nav-58 : 6.5rem;
+
+  --sp-cir-16 : 2rem;
+  --sp-cir-40 : 4.4rem;
+  --sp-cir-52 : 5.4rem;
+
+  --sp-56 : 6rem;
+  --sp-105 : 13rem;
+  --sp-122 : 15rem;
+
+  --sp-wid-86 : 9.4rem;
+
+  --sp-acc-0 : 1rem;
+}
+
+:root.font-large {
+  --mo-fz-xxxsm: 1.3rem; 
+  --mo-fz-xxssm: 1.3rem;
+  --mo-fz-xxsm: 1.5rem;
+  --mo-fz-xsm: 1.6rem;
+  --mo-fz-sm: 1.7rem;
+  --mo-fz-smd: 1.8rem;
+  --mo-fz-md: 2rem;
+  --mo-fz-lg: 2.2rem;
+  --mo-fz-xlg: 2.4rem;
+  --mo-fz-xxlg: 3.4rem;
+
+  --sp-nav-58 : 7rem;
+
+  --sp-cir-16 : 2.2rem;
+  --sp-cir-40 : 4.8rem;
+  --sp-cir-52 : 6.8rem;
+
+  --sp-56 : 6.4rem;
+  --sp-105 : 14.5rem;
+  --sp-122 : 16rem;
+
+  --sp-wid-86 : 11rem;
+
+  --sp-acc-0 : 6.2rem;
+}
+
+

@@ -1,0 +1,56 @@
+/* react-spring-bottom-sheet 기본 스타일 오버라이드 */
+:global([data-rsbs-overlay]) {
+    border-top-left-radius: 2rem;
+    border-top-right-radius: 2rem;
+    background-color: var(--color-white);
+    z-index: 9999 !important;
+}
+:global([data-rsbs-backdrop]) {
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 99;
+}
+:global([data-rsbs-header]) {
+    padding: 0;
+    box-shadow: none;
+}
+:global([data-rsbs-header]:before) {
+    display: none !important;
+}
+:global([data-rsbs-footer]) {
+    box-shadow: none;
+}
+
+.header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 4.4rem;
+    padding: var(--sp-08) var(--sp-50);
+    padding-top: 4rem;
+}
+.title {
+    font-size: var(--mo-fz-lg);
+    font-weight: 700;
+    color: var(--color-main-black);
+    text-align: center;
+}
+.closeBtn {
+    position: absolute;
+    top: 30%;
+    right: var(--sp-16);
+    transform: translateY(-40%);
+    width: 2.4rem;
+    height: 2.4rem;
+    background: url(../../images/common/i_close_btn.svg) no-repeat center;
+    background-size: 100%;
+}
+
+.body {
+    padding: 0 var(--sp-16) 0;
+}
+
+.footer {
+    padding: var(--sp-12) 0 calc(var(--sp-12) + env(safe-area-inset-bottom));
+    background-color: var(--color-white);
+}
